@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "recipehandler",
+  "name": "NoMoreRecipeConflict",
+  "version": "${version}",
+  "environment": "*",
+  "description": "Switch between conflicting recipes",
+  "depends": {
+    "minecraft": "1.6.4-mite",
+    "fishmodloader": ">=3.4.0"
+  },
+  "authors": [
+    "stimmedcow",
+    "Xy_Lose"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/yarcf"
+  },
+  "entrypoints": {
+    "main": [
+      "assets.recipehandler.RecipeMod"
+    ]
+  },
+  "mixins": [
+    "recipehandler.mixins.json"
+  ]
+}
